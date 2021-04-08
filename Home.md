@@ -9,3 +9,5 @@ Our curricula is project-based, so your lessons should, for the most part, focus
 You will also write lecture-style lessons explaining big concepts, before attempting a project lessons, but these lecture lessons that 'tell, don't show' should be a minority in the curriculum.
 
 The pattern of this curriculum has been inspired from three years of work developing workshops for Front-End Foxes. Read more on [dev.to](https://dev.to/frontendfoxes/the-way-of-the-fox-the-vue-vixens-curriculum-290) about this style of pedagogy.
+
+Links in the right-hand navigation are available to learn more.
