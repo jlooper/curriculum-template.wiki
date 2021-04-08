@@ -1,0 +1,1 @@
+The 'voice' of your curriculum is how you are 'addressing' your students from the written content. While you should keep your own 'unique' voice to add authenticity of your writing, here are some guidelines on keeping a standard 'voice' throughout.
