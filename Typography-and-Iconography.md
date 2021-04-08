@@ -1,4 +1,4 @@
-This is a short document describing the typography and iconography for our lessons. 
+The typography and iconography of our lessons should remain standard for each curriculum.
 
 `# Lesson Topic`
 
