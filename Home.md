@@ -11,3 +11,11 @@ You will also write lecture-style lessons explaining big concepts, before attemp
 The pattern of this curriculum has been inspired from three years of work developing workshops for Front-End Foxes. Read more on [dev.to](https://dev.to/frontendfoxes/the-way-of-the-fox-the-vue-vixens-curriculum-290) about this style of pedagogy.
 
 Links in the right-hand navigation are available to learn more.
+
+## Peripherals
+
+Our curricula includes two low-stakes quizzes per lesson, built in the included quiz app (see the `/quiz-app` folder). Each lesson includes knowledge checks, a challenge, a review & self-study section, and an assignment. Each lesson and section has a folder for community-generated translations.
+
+## Tools
+
+Chris Noring built a [CLI for the curriculum](https://github.com/softchris/curriculum) that comes in handy when you need to quickly build a new set of lesson files. 
