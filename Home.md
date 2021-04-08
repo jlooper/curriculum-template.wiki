@@ -1,0 +1,3 @@
+# Curriculum Style Guide
+
+## Typography
