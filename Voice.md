@@ -12,6 +12,8 @@ Use [Alex.js](https://alexjs.com/) to check for non-inclusive terms. There is a 
 Some articles about inclusive writing include:
 
 - NAU's [inclusive writing guide](https://nau.edu/writing-style-guide/inclusive-writing/)
+- [Writing Inclusive Copy](https://crescendowork.com/guide-start-diversity-inclusion-strategy/inclusion-guideline-write-inclusive-copy) by Crescendoworks
+- [Microsoft's Bias-free communication documentation](https://docs.microsoft.com/en-us/style-guide/bias-free-communication)
 
 ## Write for ease of translation
 
