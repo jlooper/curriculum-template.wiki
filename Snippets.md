@@ -1,0 +1,1 @@
+Here are snippets you can copy and paste to grab the markdown you need in a lesson.
