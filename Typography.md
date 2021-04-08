@@ -1,12 +1,10 @@
 This is a short document describing the typography and iconography for our lessons. 
 
-**Typography**
+`# Lesson Topic`
 
-# Lesson Topic
+`## Quiz Links, Challenge, Review & Self Study, Assignment Title, and Topic Headings (capitalize each word of these headings)`
 
-## Quiz Links, Challenge, Review & Self Study, Assignment Title, and Topic Headings (capitalize these)
-
-### Tasks
+`### Tasks`
 
 > Special callouts
 
@@ -20,13 +18,17 @@ code blocks
 
 **Icons**
 
-✅ Knowledge Check
+✅  Knowledge Check
 
-🚀 Challenge
+🚀  Challenge
 
-🎓 Lexicon/Jargon Descriptions
+🎓  Lexicon/Jargon Descriptions
 
 🧮  Show Me the Math
 
 💁  'Trivia' or interesting supplemental content
+
+You can use Blockquotes throughout to emphasize callouts, including those with icons
+
+> ✅ Here's a knowledge check!
 
