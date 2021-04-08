@@ -1,5 +1,9 @@
 The typography and iconography of our lessons should remain standard for each curriculum.
 
+---
+
+**Typography**
+
 `# Lesson Topic`
 
 `## Quiz Links, Challenge, Review & Self Study, Assignment Title, and Topic Headings (capitalize each word of these headings)`
