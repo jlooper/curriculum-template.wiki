@@ -1,12 +1,17 @@
-The 'voice' of your curriculum is how you are 'addressing' your students from the written content. While you should keep your own 'unique' voice to add authenticity of your writing, here are some guidelines on keeping a standard 'voice' throughout.
+> Contrary to what some people seem to believe, simple writing is not the product of simple minds. A simple, unpretentious style has both grace and power. By not calling attention to itself, it allows the reader to focus on the message.
+—Richard Lederer and Richard Dowis, _Sleeping Dogs Don’t Lay_
+
+The 'voice' of your curriculum codifies how you 'address' your students from written content. While you should keep your own 'unique' voice to add authenticity of your writing, a simple style will always be appropriate. Here are some guidelines on keeping a standard 'voice' throughout.
 
 ## Write inclusively
 
 Our curricula needs to appeal to a very wide variety of age groups, from Middle School students up to faculty, career-changing professionals, and beyond. For this reason, we write simply and inclusively.
 
-Use Alex.js to check for non-inclusive terms. There is a good Alex VS Code extension that can check for problematic words and phrases.
+Use [Alex.js](https://alexjs.com/) to check for non-inclusive terms. There is a good [Alex VS Code extension](https://marketplace.visualstudio.com/items?itemName=TLahmann.alex-linter) that acts as a linter and can check for problematic words and phrases.
 
+Some articles about inclusive writing include:
 
+- NAU's [inclusive writing guide](https://nau.edu/writing-style-guide/inclusive-writing/)
 
 ## Write for ease of translation
 
@@ -16,19 +21,25 @@ Much of the content you write might be translated by community people, so it's i
 
 ## Give credit
 
-## Pitfalls
+Make sure to give credit to any reused content, images, or ideas. A blockquote with a link can often suffice.
 
-## Patterns
+## Proofread
+
+Spell-checking is good, and proofreading is better. Beware the improper use of `it's/its`, `their/they're`, and other grammatical mistakes.
+
+## Positive Patterns
 
 Write as if you are addressing an audience as a friendly lecturer. Use terms such as 'In this lesson, you will learn' rather than 'In this lesson, we'll learn' or 'I will teach'. This style helps students feel included and as if the lesson was written with them in mind. Using phrases such as 'you will learn' imparts your confidence that they WILL be able to grasp the concepts. It is a self-fulfilling prophecy!
 
-Write for beginners. If you find yourself needing to use specialized technical words or phrases, call them out and explain them as simply as possible.
+Light colloquialisms and contractions (you'll, we'll) are acceptable in moderation.
+
+Write for beginners. If you find yourself needing to use specialized technical words or phrases, call them out and explain them as simply as possible. Use the active voice and action verbs for a lively flow.
 
 Help students further their knowledge, but don't rewrite documentation. Use blockquote callouts with links to learn more, rather than writing in depth about a given topic that is better covered in documentation. Include instrumented links to Microsoft Learn modules for students. For specific jargon vocabulary that needs to be understood in a lesson, use emoji callouts to explain the jargon briefly, with a link to learn more. 
 
 ## Examples
 
-Here is an example of a nice writing style for our curricula:
+Here is an example of a good writing style for our curricula:
 
 ```
 In this series of lessons, you'll learn how to build a browser extension that will work on Chrome, Firefox and Edge browsers. In this part, you'll discover how browsers work and you'll scaffold out the elements of the browser extension.
