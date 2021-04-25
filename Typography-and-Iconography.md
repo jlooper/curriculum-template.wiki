@@ -32,6 +32,8 @@ code blocks
 
 💁  'Trivia' or interesting supplemental content
 
+⚖️ Ethics consideration callout
+
 You can use Blockquotes throughout to emphasize callouts, including those with icons
 
 > ✅ Here's a knowledge check!
